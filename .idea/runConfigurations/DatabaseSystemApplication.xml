@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="DatabaseSystemApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+    <module name="database-system" />
+    <option name="SPRING_BOOT_MAIN_CLASS" value="com.inventory.database_system.DatabaseSystemApplication" />
+    <option name="ACTIVE_PROFILES" value="" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
